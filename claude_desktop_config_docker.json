@@ -1,0 +1,22 @@
+{
+  "mcp": {
+    "servers": {
+      "powerbi": {
+        "command": "docker",
+        "args": [
+          "run",
+          "--rm",
+          "--env-file",
+          "c:\\Users\\jenniferzhou\\Git\\powerbi-mcp\\.env.docker",
+          "-p",
+          "8000:8000",
+          "powerbi-mcp",
+          "python",
+          "src/server.py",
+          "--stdio"
+        ],
+        "cwd": "c:\\Users\\jenniferzhou\\Git\\powerbi-mcp"
+      }
+    }
+  }
+}
